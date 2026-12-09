@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,25 +15,32 @@
 
     <nav>
         <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
+        <a href="about.html" aria-current="page">About Me</a>
         <a href="hobbies.html">My Hobbies</a>
     </nav>
 
-    <main>
-        <h2>Who Am I?</h2>
-        <p>My name is Jenary Charles. I am a student at T.A Marryshow Community College interested in
-        IInformation technology, computers and learning new skills.</p>
+    <main class="about-main">
+        <section class="about-intro">
+            <div class="about-photo-wrap">
+                <img class="about-photo" src="images/jenary-profile.webp" alt="Portrait of Jenary Charles">
+            </div>
+            <div class="about-copy">
+                <h2>Who Am I?</h2>
+                <p>My name is Jenary Charles. I am a student at T.A. Marryshow Community College interested in information technology, computers and learning new skills.</p>
+                <p>I enjoy exploring technology and developing my abilities, especially in areas that allow me to create and build useful things.</p>
+            </div>
+        </section>
 
-        <h2>My Goals</h2>
-        <ul>
-            <li>Improve my computer skills</li>
-            <li>Learn web development</li>
-            <li>Build professional websites</li>
-        </ul>
-
-        <a class="button" href="hobbies.html">Explore My Hobbies</a>
+        <section class="about-goals">
+            <h2>My Goals</h2>
+            <ul>
+                <li>Improve my computer skills</li>
+                <li>Learn web development</li>
+                <li>Build professional websites</li>
+            </ul>
+            <a class="button" href="hobbies.html">Explore My Hobbies</a>
+        </section>
     </main>
-
 
 </body>
 </html>
