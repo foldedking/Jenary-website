@@ -1,46 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about Jenary Charles, an Information Technology student.">
+  <title>About | Jenary Charles</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Shared navigation identifies the current page for visitors. -->
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Jenary Charles home">JC<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="hobbies.html">Hobbies</a></nav>
+    <a class="nav-cta" href="hobbies.html">My interests <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <!-- Page introduction summarizes Jenary's education and career direction. -->
+    <section class="page-hero section-wrap">
+      <p class="eyebrow">A LITTLE ABOUT ME</p>
+      <h1>Learning, improving,<br><span>and finding my path.</span></h1>
+      <p class="page-lead">A closer look at my background, the way I approach challenges, and where I'd like to go in technology.</p>
+    </section>
 
-    <header>
-        <h1>About Me</h1>
-        <p class="subtitle">Get to know me</p>
-    </header>
+    <!-- Personal background combines a portrait with a short biography. -->
+    <section class="section-wrap about-layout">
+      <div class="about-photo">
+        <img src="assets/images/jenary-profile.webp" alt="Jenary Charles smiling slightly for a portrait outdoors">
+        <div class="photo-caption"><span class="status-dot"></span> JENARY CHARLES</div>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">WHO I AM</p>
+        <h2>I'm an IT student with a curiosity for how technology works.</h2>
+        <p>My name is Jenary Charles, and I study Information Technology at T.A. Marryshow Community College (TAMCC). I'm interested in computers, digital tools, and learning how technology can be used to solve everyday problems.</p>
+        <p>I enjoy approaching challenges independently, thinking through problems, and finding practical ways to reach a solution. I see every new project and skill as an opportunity to improve.</p>
+      </div>
+    </section>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html" aria-current="page">About Me</a>
-        <a href="hobbies.html">My Hobbies</a>
-    </nav>
+    <!-- Values section explains the qualities used throughout study and projects. -->
+    <section class="soft-section">
+      <div class="section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">WHAT DRIVES ME</p><h2>How I approach things.</h2></div><p>These are qualities I try to bring to my studies and the work I take on.</p></div>
+        <div class="values-grid">
+          <article class="value-card"><span class="value-icon">↗</span><h3>Independent</h3><p>I like taking initiative, exploring ideas, and working through tasks on my own.</p></article>
+          <article class="value-card"><span class="value-icon">⌕</span><h3>Analytical</h3><p>I enjoy examining a problem, considering the details, and understanding how things connect.</p></article>
+          <article class="value-card"><span class="value-icon">◇</span><h3>Problem-solving</h3><p>I aim to find sensible solutions and learn from the process when something doesn't work the first time.</p></article>
+        </div>
+      </div>
+    </section>
 
-    <main class="about-main">
-        <section class="about-intro">
-            <div class="about-photo-wrap">
-                <img class="about-photo" src="images/jenary-profile.webp" alt="Portrait of Jenary Charles">
-            </div>
-            <div class="about-copy">
-                <h2>Who Am I?</h2>
-                <p>My name is Jenary Charles. I am a student at T.A. Marryshow Community College interested in information technology, computers and learning new skills.</p>
-                <p>I enjoy exploring technology and developing my abilities, especially in areas that allow me to create and build useful things.</p>
-            </div>
-        </section>
-
-        <section class="about-goals">
-            <h2>My Goals</h2>
-            <ul>
-                <li>Improve my computer skills</li>
-                <li>Learn web development</li>
-                <li>Build professional websites</li>
-            </ul>
-            <a class="button" href="hobbies.html">Explore My Hobbies</a>
-        </section>
-    </main>
-
+    <!-- Future goals are ordered to show clear areas for continued growth. -->
+    <section class="section-wrap goals-section">
+      <p class="eyebrow">LOOKING AHEAD</p><h2>Where I'd like to grow.</h2>
+      <div class="goal-list">
+        <div class="goal-item"><span>01</span><div><h3>Cybersecurity</h3><p>I'm interested in learning how systems and information can be protected, and how digital security challenges are handled.</p></div></div>
+        <div class="goal-item"><span>02</span><div><h3>Web design</h3><p>I'm also interested in designing and building websites that are useful, accessible, and enjoyable to use.</p></div></div>
+        <div class="goal-item"><span>03</span><div><h3>Keep developing</h3><p>My goal is to keep strengthening my IT knowledge, gain practical experience, and discover which area suits me best.</p></div></div>
+      </div>
+      <a class="button button-primary" href="hobbies.html">See what I enjoy <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="index.html">JC<span>.</span></a><p>Designed as a small window into who I am.</p><span>© 2026 Jenary Charles</span></div></footer>
 </body>
 </html>
