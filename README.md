@@ -1,11 +1,27 @@
 # Jenary Charles — Personal Portfolio Website
 
-A responsive three-page personal website built with HTML5 and CSS3.
+A responsive three-page personal website introducing me, my Information Technology studies, my interests, and the areas of technology I would like to explore.
 
 ## Pages
-- `index.html` — homepage and introduction.
-- `about.html` — background, studies, personal strengths, and career interests.
-- `hobbies.html` — open-world games, first-person shooters, puzzles, chess, and manga.
+- `index.html` — homepage, introduction, time-based greeting, and live clock.
+- `about.html` — background, strengths, career interests, and expandable information.
+- `hobbies.html` — interests with a live search/filter.
+
+## JavaScript enhancements
+The website now includes five JavaScript features:
+1. **Dark/light mode toggle:** changes the website theme when the visitor presses the button. The selected theme is saved in the browser with `localStorage`.
+2. **Time-based greeting:** checks the visitor's local hour and displays a morning, afternoon, or evening greeting.
+3. **Live digital clock:** displays the visitor's local time and updates every second.
+4. **Hobby search:** checks the text in the search field and hides hobby cards that do not match. It also updates the number of visible results.
+5. **Show more section:** expands or collapses extra information on the About page when the visitor clicks the button.
+
+The JavaScript is stored in the external file `js/script.js` and is linked to each page using a script element with the `defer` attribute.
+
+## Technologies
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
 
 ## Folder structure
 ```text
@@ -15,38 +31,32 @@ jenary_personal_website/
 ├── hobbies.html
 ├── style.css
 ├── README.md
+├── js/
+│   └── script.js
 └── assets/
     └── images/
         └── jenary-profile.webp
 ```
 
 ## Run the website
-Open `index.html` in a browser, or open the folder in Visual Studio Code and use the Live Server extension.
+Open `index.html` in a browser, or open the project folder in Visual Studio Code and use the Live Server extension. The theme toggle, greeting, clock, hobby search, and About-page expand button run in the browser. The hobby photographs are hosted externally, so they require an internet connection.
 
-## Images
-- `assets/images/jenary-profile.webp` is the portrait supplied for this website.
-- The hobbies page uses externally hosted illustrative photographs from Unsplash. An internet connection is required to load those images.
+## GitHub workflow for this assignment
+Use the existing repository from the previous assignment. Before making changes, switch to the latest `main` branch and create a new branch named `feature/javascript-enhancements`. Complete and commit the JavaScript work on that branch, then push it to GitHub. Create a Pull Request with `main` as the base branch, review the changes, and merge it only after testing. Do not claim the branch or Pull Request is complete until those actions have been carried out in GitHub.
 
-## Design and accessibility
-The design is intentionally simple and suitable for a college student learning web design. It uses a small colour palette, plain system fonts, straightforward cards, and minimal decoration. The pages use semantic HTML landmarks (`header`, `nav`, `main`, `section`, `article`, and `footer`), descriptive page titles, and image alternative text. A shared stylesheet keeps the pages consistent. CSS media queries adjust the navigation, cards, and page layouts for desktop, tablet, and mobile screens.
-
-## Suggested Git workflow for the assignment
-The ZIP contains the website files, not a preconfigured Git remote. In VS Code, open the project folder and run:
-
+Example commands (run from the project folder after connecting the existing repository):
 ```bash
-git init
+git switch main
+git pull origin main
+git switch -c feature/javascript-enhancements
 git add .
-git commit -m "Add responsive personal portfolio"
-git branch redesign
-git switch redesign
-# Make and commit any further redesign changes on this branch.
+git commit -m "feat: add theme toggle and time greeting"
 git add .
-git commit -m "Refine portfolio content and responsive layout"
+git commit -m "feat: add hobby search and expandable about section"
+git push -u origin feature/javascript-enhancements
 ```
 
-Then publish the branch to your GitHub repository, open a Pull Request from `redesign` into `main`, and merge it after checking the preview. Use meaningful commits as you work rather than making one large final commit.
-
 ## Reflection (150–250 words)
-Redesigning this website gave me an opportunity to present more than a basic introduction. I organised the content into three connected pages so visitors can move from the homepage to my background and then to my interests. The About page explains that I study Information Technology at T.A. Marryshow Community College and that I am interested in cybersecurity and web design. It also highlights qualities I try to apply when learning, including independence, analytical thinking, and problem-solving.
+For this assignment, I added five JavaScript features to improve the way visitors can interact with my personal website. The first feature is a dark and light mode button, which changes the page colours and saves the visitor's choice in the browser. I also added a greeting that changes depending on the time of day and a digital clock that updates every second. On the Hobbies page, visitors can search for an interest, and JavaScript filters the cards to show matching results. The About page has a Show More button that reveals extra information when it is clicked.
 
-I used semantic HTML elements to organise the content and one shared CSS file to style all three pages. I kept the design simple by using a limited colour palette, regular fonts, basic layouts, and only a small amount of decoration. I used CSS grids and media queries to make the pages adjust to desktop, tablet, and mobile screens. My portrait is stored locally in the project folder, while the hobbies page uses external photographs for examples. This project gave me practice with organising website files, using image alternative text, and adding comments to explain parts of my CSS. I still need to test the pages at different screen sizes, check that all links work, and complete the Git branch and Pull Request process. Making the changes helped me understand how small design choices can make a website easier to read without making it look overly complicated.
+One challenge was making sure the JavaScript only runs on pages that contain the related elements. I used element checks before adding event listeners so that the shared script can be linked to all three pages. I learned how JavaScript can select HTML elements, respond to events, change text, and update element visibility. I also practised using browser local storage to keep the theme choice. The assignment helped me understand why a separate JavaScript file makes a project easier to organise. I still need to complete the branch, commits, Pull Request, and final screenshots in my GitHub repository as part of the submission process.

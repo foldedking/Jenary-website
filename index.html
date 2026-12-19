@@ -8,7 +8,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Shared navigation links keep movement between the portfolio pages simple. -->
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Jenary Charles home">JC<span>.</span></a>
     <nav class="main-nav" aria-label="Main navigation">
@@ -16,15 +15,17 @@
       <a href="about.html">About</a>
       <a href="hobbies.html">Hobbies</a>
     </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Dark mode</button>
     <a class="nav-cta" href="about.html">Get to know me <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
-    <!-- Introduction: first section visitors see, including Jenary's profile and interests. -->
     <section class="hero section-wrap">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO</p>
-        <h1>Hi, I'm <span>Jenary-lee Charles</span></h1>
+        <p class="time-greeting" id="timeGreeting" aria-live="polite">Welcome to my website.</p>
+        <p class="live-clock" id="liveClock" aria-live="off">Loading local time...</p>
+        <h1>Hi, I'm <span>Jenary.</span><br>Curious by nature.<br>Driven by technology.</h1>
         <p class="hero-intro">I'm an Information Technology student at T.A. Marryshow Community College, exploring the world of technology and building skills for the future.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="about.html">More about me <span aria-hidden="true">→</span></a>
@@ -43,7 +44,6 @@
       </div>
     </section>
 
-    <!-- A short introduction provides context before the page links. -->
     <section class="intro-strip">
       <div class="section-wrap strip-inner">
         <p class="eyebrow">A QUICK INTRODUCTION</p>
@@ -51,7 +51,6 @@
       </div>
     </section>
 
-    <!-- Explore cards guide visitors to the About and Hobbies pages. -->
     <section class="section-wrap explore-section">
       <div class="section-heading">
         <div><p class="eyebrow">GET TO KNOW ME</p><h2>A little more about my world.</h2></div>
@@ -73,5 +72,6 @@
   </main>
 
   <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="index.html">JC<span>.</span></a><p>Designed as a small window into who I am.</p><span>© 2026 Jenary Charles</span></div></footer>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
