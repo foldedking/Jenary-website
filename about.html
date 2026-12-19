@@ -8,21 +8,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Shared navigation identifies the current page for visitors. -->
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Jenary Charles home">JC<span>.</span></a>
     <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="hobbies.html">Hobbies</a></nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Dark mode</button>
     <a class="nav-cta" href="hobbies.html">My interests <span aria-hidden="true">↗</span></a>
   </header>
   <main>
-    <!-- Page introduction summarizes Jenary's education and career direction. -->
     <section class="page-hero section-wrap">
       <p class="eyebrow">A LITTLE ABOUT ME</p>
       <h1>Learning, improving,<br><span>and finding my path.</span></h1>
       <p class="page-lead">A closer look at my background, the way I approach challenges, and where I'd like to go in technology.</p>
     </section>
 
-    <!-- Personal background combines a portrait with a short biography. -->
     <section class="section-wrap about-layout">
       <div class="about-photo">
         <img src="assets/images/jenary-profile.webp" alt="Jenary Charles smiling slightly for a portrait outdoors">
@@ -36,7 +34,6 @@
       </div>
     </section>
 
-    <!-- Values section explains the qualities used throughout study and projects. -->
     <section class="soft-section">
       <div class="section-wrap">
         <div class="section-heading"><div><p class="eyebrow">WHAT DRIVES ME</p><h2>How I approach things.</h2></div><p>These are qualities I try to bring to my studies and the work I take on.</p></div>
@@ -48,7 +45,6 @@
       </div>
     </section>
 
-    <!-- Future goals are ordered to show clear areas for continued growth. -->
     <section class="section-wrap goals-section">
       <p class="eyebrow">LOOKING AHEAD</p><h2>Where I'd like to grow.</h2>
       <div class="goal-list">
@@ -56,9 +52,15 @@
         <div class="goal-item"><span>02</span><div><h3>Web design</h3><p>I'm also interested in designing and building websites that are useful, accessible, and enjoyable to use.</p></div></div>
         <div class="goal-item"><span>03</span><div><h3>Keep developing</h3><p>My goal is to keep strengthening my IT knowledge, gain practical experience, and discover which area suits me best.</p></div></div>
       </div>
-      <a class="button button-primary" href="hobbies.html">See what I enjoy <span aria-hidden="true">→</span></a>
+      <button class="button button-primary" id="moreAboutButton" type="button" aria-expanded="false" aria-controls="moreAboutPanel">Show more</button>
+      <div class="more-about-panel" id="moreAboutPanel" hidden>
+        <h3>What I'm working towards</h3>
+        <p>I want to keep building practical skills through projects, practise explaining how my work functions, and learn more about both cybersecurity and web development.</p>
+      </div>
+      <a class="button button-secondary" href="hobbies.html">See what I enjoy <span aria-hidden="true">→</span></a>
     </section>
   </main>
   <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="index.html">JC<span>.</span></a><p>Designed as a small window into who I am.</p><span>© 2026 Jenary Charles</span></div></footer>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

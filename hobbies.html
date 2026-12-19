@@ -8,22 +8,27 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Shared navigation identifies the current page for visitors. -->
   <header class="site-header">
     <a class="brand" href="index.html" aria-label="Jenary Charles home">JC<span>.</span></a>
     <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="hobbies.html">Hobbies</a></nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Dark mode</button>
     <a class="nav-cta" href="about.html">About me <span aria-hidden="true">↗</span></a>
   </header>
   <main>
-    <!-- Page introduction introduces Jenary's interests outside of school. -->
     <section class="page-hero section-wrap">
       <p class="eyebrow">OUTSIDE THE CLASSROOM</p>
       <h1>Things I enjoy<br><span>in my own time.</span></h1>
       <p class="page-lead">From exploring virtual worlds to thinking several moves ahead, my hobbies give me different ways to relax and stay curious.</p>
     </section>
 
-    <!-- Hobby cards present each interest consistently using an image and description. -->
-    <section class="section-wrap hobby-grid">
+    <section class="section-wrap hobby-tools" aria-label="Find an interest">
+      <label for="hobbySearch">Search my interests</label>
+      <input id="hobbySearch" type="search" placeholder="Try gaming, chess, manga..." autocomplete="off">
+      <p id="hobbyCount" class="hobby-count" aria-live="polite">Showing all 5 interests.</p>
+      <p id="noHobbies" class="no-results" hidden>No interests match that search. Try another word.</p>
+    </section>
+
+    <section class="section-wrap hobby-grid" id="hobbyGrid">
       <article class="hobby-card hobby-openworld">
         <div class="hobby-image"><img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=85" alt="Gaming setup with a controller and illuminated screen" loading="lazy"><span class="hobby-index">01</span></div>
         <div class="hobby-content"><p class="eyebrow">GAMING</p><h2>Open-world games</h2><p>I enjoy games that let me explore large environments, discover different places, and choose how I approach challenges.</p></div>
@@ -46,9 +51,9 @@
       </article>
     </section>
 
-    <!-- Closing band summarizes the overall theme of curiosity and learning. -->
     <section class="closing-band"><div class="section-wrap closing-inner"><p class="eyebrow">A MIX OF INTERESTS</p><h2>Explore. Think. Learn. Enjoy.</h2><p>Whether I'm playing a game, solving a puzzle, or reading, I enjoy activities that give me something interesting to discover.</p></div></section>
   </main>
   <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="index.html">JC<span>.</span></a><p>Designed as a small window into who I am.</p><span>© 2026 Jenary Charles</span></div></footer>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
